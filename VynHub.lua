@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kazzzmo/99night/refs/heads/main/VynHub_VietHoa_Dynamic_Top.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=88night"))()
