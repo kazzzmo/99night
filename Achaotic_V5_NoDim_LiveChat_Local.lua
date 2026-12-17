@@ -471,6 +471,6 @@ env[CLEANUP]=function()
 end
 -- Exact original link supplied by the user; executed only on the user's client.
 local success,err=pcall(function()
-    loadstring(game:HttpGet("https://altheris.xyz/v4/loaders/achaotic-bloxfruit/99b013082701fc06d316900be420dd49.lua"))()
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/25a433929d4457bcd83beaa3576d07d7.lua"))()
 end)
 if not success then warn("Achaotic loader: "..tostring(err)) end
